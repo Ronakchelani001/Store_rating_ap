@@ -1,0 +1,39 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f3f4f6; color: #222; }
+.container { max-width: 1000px; margin: 20px auto; padding: 0 16px; }
+.navbar { display: flex; align-items: center; gap: 24px; background: #1f2937; color: #fff; padding: 12px 24px; }
+.navbar a { color: #d1d5db; margin-right: 16px; text-decoration: none; }
+.navbar a:hover { color: #fff; }
+.navbar .links { flex: 1; }
+.navbar .right { display: flex; align-items: center; gap: 12px; }
+.card { background: #fff; padding: 20px; border-radius: 6px; margin-bottom: 20px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+.narrow { max-width: 400px; margin: 40px auto; }
+label { display: block; margin: 12px 0 4px; font-size: 14px; }
+input, select, textarea { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px; font-size: 14px; }
+button { background: #2563eb; color: #fff; border: 0; padding: 8px 16px; border-radius: 4px; cursor: pointer; margin-top: 12px; }
+button:hover { background: #1d4ed8; }
+.navbar button { margin-top: 0; }
+.error { color: #b91c1c; font-size: 14px; margin: 6px 0; }
+.success { color: #15803d; font-size: 14px; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.grid button { margin-top: 0; }
+.filters { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 12px; }
+.table-wrap { overflow-x: auto; background: #fff; border-radius: 6px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e5e7eb; font-size: 14px; }
+th { background: #f9fafb; }
+th.sortable { cursor: pointer; user-select: none; }
+tr.clickable { cursor: pointer; }
+tr.clickable:hover { background: #f3f4f6; }
+.empty { text-align: center; color: #888; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.stat { text-align: center; color: #555; }
+.stat span { display: block; font-size: 36px; font-weight: bold; color: #111; }
+.rate { display: flex; align-items: center; gap: 6px; }
+.rate select { width: 80px; }
+.rate button { margin-top: 0; padding: 6px 12px; }
+.modal { position: fixed; inset: 0; background: rgba(0,0,0,0.4); display: flex; align-items: center; justify-content: center; }
+.modal .card { width: 400px; }
+@media (max-width: 700px) {
+  .grid, .filters, .stats { grid-template-columns: 1fr; }
+}
